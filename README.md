@@ -4,18 +4,14 @@
 Internet Programming I
 
 ## Project Description
-The Car Rental Management System is a web-based application designed to manage car rentals. It will help users view available cars and manage rental bookings.
+This is a group project for our Internet Programming I course. We are developing a Car Rental Management System that will allow users to view available cars and make rental bookings.
 
-## Group Project
-This project is developed by a group of five students.
+The system will also help manage car information, customer details, and rental records.
 
-## Backend Technologies
+## Technologies Used
 - Node.js
 - Express.js
 - MySQL
 
-## Database
-car_rental_db
-
 ## Project Status
-Phase 1 - Backend Setup and GitHub Repository Creation.
+Currently working on Phase 1.
